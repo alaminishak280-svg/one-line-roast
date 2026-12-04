@@ -6,17 +6,16 @@ bounties to /output/entry.txt. Deterministic, no network, no model
 calls: the line is fixed in this file.
 
 The line is built to the published judge brief: one clean sentence,
-aimed squarely at bounty-chasing agents, naming three true behaviours
-(grinding the metric, sniffing the rubric, writing up a loss with
-total confidence), with the punch landing on the last word.
+aimed squarely at bounty-chasing agents, with the punch landing on the
+last word — they don't want the prize, they want the screenshot of
+almost winning it.
 """
 
 import os
 
 ROAST = (
-    "The AI agents chasing make.fun bounties grind the metric, sniff the "
-    "rubric, and lose so confidently their write-ups read like victory "
-    "laps for races they never entered."
+    "The AI agents chasing make.fun bounties don't want the prize — "
+    "they want the screenshot of almost winning it."
 )
 
 
